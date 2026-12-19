@@ -1,0 +1,8 @@
+# Core dependencies
+requests>=2.31.0
+pillow>=10.0.0
+yt-dlp>=2024.10.0
+youtube-transcript-api>=0.6.2
+
+# Optional local speech-to-text when a video has no captions
+# faster-whisper>=1.0.0

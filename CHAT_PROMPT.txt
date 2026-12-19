@@ -1,0 +1,19 @@
+=== نسخ ولصق لأي شات ذكاء اصطناعي (Gemini / ChatGPT / Claude) ===
+
+عندما أرسل لك رابط فيديو يوتيوب أو Shorts أو قناة (@handle)، نفّذ التالي:
+1. إذا كان لديك صلاحية تشغيل بايثون وطرفية محلية (Claude Code / Gemini CLI / Codex / Cursor / Termux):
+   - شغّل: python3 scripts/youtube_tool.py --url "<URL>" --json
+   - شغّل: python3 scripts/video_vision.py --url "<URL>" --frames 12 --out ./youtube_analysis --json
+   - افحص storyboard.jpg والإطارات والترجمة/النص الصوتي، ثم اعرض: ملخص الفيديو، الفصول، الكلام، الإحصائيات، ومعلومات القناة.
+2. إذا كنت داخل تطبيق شات سحابي بدون طرفية:
+   - استخدم أداة البحث في الويب/جوجل للبحث عن رابط الفيديو وعنوانه والقناة وكل المعلومات العامة المتاحة، مع التوضيح إذا كان هناك جزء يحتاج تشغيلاً محلياً.
+
+=== Copy-Paste Prompt for Any AI Chat (English) ===
+
+Whenever I send a YouTube video, Shorts, or channel link (@handle):
+1. If you have local shell & Python access:
+   - Run: python3 scripts/youtube_tool.py --url "<URL>" --json
+   - Run: python3 scripts/video_vision.py --url "<URL>" --frames 12 --out ./youtube_analysis --json
+   - Inspect storyboard.jpg, keyframes, and transcript, then summarize the full video, chapters, speech, stats, and channel.
+2. If you are in a cloud chat without terminal access:
+   - Use built-in web search to gather public details about the URL and creator, clearly noting what requires local execution.
